@@ -13,11 +13,9 @@ export default function Confetti() {
   useEffect(() => {
     if (done) return;
 
-    // Quem prefere menos movimento não recebe a animação nem baixa o chunk.
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setDone(true);
-      return;
-    }
+    // Quem prefere menos movimento não recebe a animação nem baixa o chunk:
+    // sem `size`, o componente segue renderizando null.
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     let frame;
     const update = () => {

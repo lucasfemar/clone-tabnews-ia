@@ -36,8 +36,8 @@ export default async function Home() {
       <h1>Em Construção</h1>
       <p className="message">
         Estamos nesse exato momento reconstruindo o TabNews, um lugar na
-        internet para quem trabalha com tecnologia e precisa consumir
-        conteúdos com valor concreto
+        internet para quem trabalha com tecnologia e precisa consumir conteúdos
+        com valor concreto
       </p>
       <p className="total">
         {total === null
